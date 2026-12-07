@@ -14,7 +14,7 @@
 
 ### Über mich
 
-Ich bin **Niklas**, gehe an die Berufsschule und programmiere in meiner Freizeit.
+Ich bin **Niklas**.
 
 - 🤝 Meine Projekte baue ich zusammen mit meinem Kollegen **[Elias](https://github.com/EliasAslan)**
 - 🔭 Gerade arbeiten wir an **[Study Hub](https://github.com/EliasAslan/StudyHub)** – ein Schulplaner für Hausaufgaben, Prüfungen und Stundenplan
