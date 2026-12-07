@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Hey, ich bin Niklas – ich baue Apps, die den Alltag ruhiger machen.">
+<img src="assets/header.svg" width="100%" alt="Hey, ich bin Niklas – ich programmiere Apps und kleine Tools.">
 
 <br>
 
@@ -14,14 +14,12 @@
 
 ### Über mich
 
-Ich bin **Niklas**, gehe an die Berufsschule und baue nebenher Apps, die wir selbst im Alltag brauchen – ruhig, schnell und ohne unnötigen Lärm.
-Am liebsten **local-first**: Daten bleiben zuerst auf dem Gerät, funktionieren offline und synchronisieren erst, wenn es Sinn ergibt.
+Ich bin **Niklas**, gehe an die Berufsschule und programmiere in meiner Freizeit.
 
 - 🤝 Meine Projekte baue ich zusammen mit meinem Kollegen **[Elias](https://github.com/EliasAslan)**
-- 🔭 Gerade arbeiten wir an **[Study Hub](https://github.com/EliasAslan/StudyHub)** – Schulalltag, Prüfungen und Lernzeit an einem Ort
+- 🔭 Gerade arbeiten wir an **[Study Hub](https://github.com/EliasAslan/StudyHub)** – ein Schulplaner für Hausaufgaben, Prüfungen und Stundenplan
 - 💪 Nebenher: **[APEX](https://github.com/EliasAslan/Califorge)** – unser eigener Calisthenics-Trainingsplaner
-- 🖥️ Study Hub läuft im Browser, auf dem Handy und als kleine **Tauri**-Desktop-App – mit denselben Daten überall
-- 💬 Frag mich gern zu **Svelte**, **Vite** oder Offline-Apps
+- 💻 Ich programmiere in **Java**, **JavaScript**, **Python** und **HTML/CSS**
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -32,7 +30,7 @@ Am liebsten **local-first**: Daten bleiben zuerst auf dem Gerät, funktionieren 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/EliasAslan/StudyHub"><img src="assets/card-studyhub.svg" width="100%" alt="Study Hub – Dein Schulalltag an einem ruhigen Ort"></a>
+      <a href="https://github.com/EliasAslan/StudyHub"><img src="assets/card-studyhub.svg" width="100%" alt="Study Hub – Schulplaner für Hausaufgaben, Prüfungen und Stundenplan"></a>
       <p align="center">
         <a href="https://em-vs-study-hub.vercel.app">Im Browser öffnen</a> ·
         <a href="https://github.com/EliasAslan/StudyHub/releases/latest">Windows-App</a> ·
@@ -51,9 +49,9 @@ Am liebsten **local-first**: Daten bleiben zuerst auf dem Gerät, funktionieren 
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-### Womit ich baue
+### Sprachen
 
-<img src="assets/stack.svg" width="100%" alt="Svelte 5, React, Vite, Tailwind CSS, JavaScript, TypeScript, Tauri 2, Rust, Neon Postgres, Supabase, IndexedDB, PWA, Vitest, Playwright, Vercel, Git, GitHub Actions">
+<img src="assets/stack.svg" width="100%" alt="Java, JavaScript, Python, HTML, CSS">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
